@@ -1,0 +1,14 @@
+<h2>Formulario Funcionario</h2>
+
+<form [formGroup]="funcionarioForm" (ngSubmit)="guardar()">
+
+  <input formControlName="nombre" placeholder="Nombre">
+  <input formControlName="apellido" placeholder="Apellido">
+  <input formControlName="cargo" placeholder="Cargo">
+  <input formControlName="dependencia" placeholder="Dependencia">
+  <input type="number" formControlName="salario" placeholder="Salario">
+  <input type="date" formControlName="fechaIngreso" placeholder="Fecha ingreso">
+
+  <button type="submit">Guardar</button>
+
+</form>
